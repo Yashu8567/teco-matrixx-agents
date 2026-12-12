@@ -1,0 +1,11 @@
+# Secrets: never commit these. Streamlit Cloud gets its keys from the app's Secrets page.
+.streamlit/secrets.toml
+.env
+
+# Python and tooling
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
